@@ -1,62 +1,51 @@
-# SEObolt SEO Checker — Chrome Extension
+<div align="center">
 
-**Free on-page SEO auditor for Chrome — instant analysis of meta tags, schema markup, headings, images, internal links, and an overall SEO score in one click.**
+# SEObolt SEO Checker for Chrome
 
-[![Download](https://img.shields.io/badge/Download-seobolt.io-blue?style=for-the-badge)](https://seobolt.io/chrome-extension)
+**Free Chrome extension that runs an on-page SEO check on the page you have open: title, meta description, schema, headings, images and links.**
 
-## About
+[Chrome Web Store](https://chromewebstore.google.com/detail/seobolt-seo-checker/kkinfapolpfcmhgljfcfjgdogaopepac) · [Extension page](https://seobolt.io/chrome-extension) · [SEObolt for WordPress](https://royalplugins.com/seobolt/) · [Privacy policy](https://seobolt.io/privacy)
 
-SEObolt SEO Checker is a free Chrome extension that runs a full on-page SEO audit on the current tab. Click the toolbar icon and get an instant score plus a categorized report covering the 57 on-page tests every SEO professional checks before publishing — title and meta description character and pixel widths, canonical and robots configuration, Open Graph and Twitter Card coverage, structured-data validity, heading hierarchy, image alt text coverage, internal linking depth, and more.
-
-The extension runs entirely locally in the browser with no account, no server round-trip, and no data sent off the device. Run it on production, staging, localhost, or any page you can load in Chrome — the audit works the same everywhere.
-
-Every test is categorized by impact and includes a short description of why it matters and how to fix it. Tests grouped as critical, warning, and info so you can prioritize the fixes that actually move rankings.
-
-## Features
-
-- 57-test on-page SEO audit
-- Overall SEO score with pass/warning/fail breakdown
-- Title and meta description (character + pixel-width checks)
-- Canonical, robots, and hreflang validation
-- Open Graph and Twitter Card coverage
-- Structured data — JSON-LD detection and type breakdown
-- Heading structure (h1 presence, nesting, empty headings)
-- Image alt-text coverage and oversized-image warnings
-- Internal vs external link counts and nofollow distribution
-- Viewport, charset, and mobile-friendliness basics
-- Exports findings to CSV or JSON
-- Runs fully local — no account, no tracking, no data collection
-
-## SEObolt SaaS Dashboard
-
-The Chrome extension covers on-page signals for one page at a time. The [SEObolt SaaS dashboard](https://seobolt.io) scales that to thousands of pages and adds rank tracking across Google + AI search (ChatGPT, Claude, Perplexity, Gemini), GSC and GA4 integration, GEO Score for AI-search visibility, competitor tracking, and automated reporting. [Pricing](https://seobolt.io/pricing).
-
-## SEObolt for WordPress
-
-The [SEObolt WordPress plugin](https://royalplugins.com/seobolt/) brings the on-page analysis directly into the WordPress editor. Every post and page gets a live score as you write, plus schema generation, sitemaps, redirects, llms.txt support, and a frontend SEO top bar. A free version is available on [WordPress.org](https://wordpress.org/plugins/seobolt/).
-
-## More Royal Plugins
-
-- [GuardPress](https://royalplugins.com/guardpress/) — WordPress security hardening
-- [SiteVault](https://royalplugins.com/sitevault/) — WordPress backups and migration
-- [Royal Affiliates](https://royalplugins.com/royal-affiliates/) — Affiliate program management
-- [FormForge](https://royalplugins.com/formforge/) — Form builder with PDF generation
-- [Royal Links](https://royalplugins.com/royal-links/) — Link management and click tracking
-
-## Free WordPress Tools
-
-- [SERP Preview](https://royalplugins.com/tools/serp-preview/) — Preview Google search result snippets
-- [Meta Tag Checker](https://royalplugins.com/tools/meta-tag-checker/) — Analyze page meta tags
-- [Schema Validator](https://royalplugins.com/tools/schema-validator/) — Validate structured data markup
-- [SSL Checker](https://royalplugins.com/tools/ssl-checker/) — Check your SSL certificate status
-
-## Disclaimer
-
-SEObolt SEO Checker is provided as-is without warranty of any kind. Automated on-page audits catch most common SEO issues but cannot replace manual review of content quality, search intent alignment, or the qualitative signals Google and AI engines use. Scores are relative and meant as a prioritization tool, not an absolute ranking predictor.
+</div>
 
 ---
-<p align="center">
-  <strong>Built by <a href="https://royalplugins.com">Royal Plugins</a></strong> · <a href="https://seobolt.io">SEObolt</a><br/>
-  Lightweight, security-first WordPress plugins and SEO tools.<br/>
-  © 2026 Royal Plugins. All rights reserved.
-</p>
+
+A missing meta description, a stray noindex or broken schema is easy to miss, because the page still looks fine. Click the SEObolt icon and you get a score out of 100, with 14 scored checks marked pass, warn or fail.
+
+## See what search engines read on your page
+
+- **Meta tags:** title and description length, canonical URL, robots, viewport, charset, favicon and page language.
+- **Social previews:** the Open Graph and Twitter Card tags that shape how a shared link looks.
+- **Schema:** every JSON-LD type on the page with its property count, plus invalid JSON and missing context.
+- **Headings:** the full H1 to H6 outline, H1 count and skipped levels.
+- **Images:** missing alt text, missing dimensions and lazy loading.
+- **Links and page size:** internal, external and nofollow links, word count and number of page elements.
+
+## Keep a record or send it to a client
+
+Export any audit as Markdown, CSV or JSON. Your last 10 audits stay in the extension's history until you clear them.
+
+## Questions
+
+**Does it only work on WordPress sites?**
+No. It reads the finished page in your browser, so it works on Shopify, Wix or custom sites too.
+
+**What happens to my page data?**
+The analysis runs in your browser, and page content and full URLs are not sent anywhere. The extension does send usage events to PostHog, an analytics service, under a random install ID. They cover actions such as opening the popup or exporting. A finished scan also sends the site's hostname, the score, and counts such as words, H1s and images without alt text. Uninstalling stops this.
+
+**Can it check my whole site?**
+No. It checks one page at a time.
+
+## Get SEObolt SEO Checker
+
+It's free, with no account. **[Add it from the Chrome Web Store](https://chromewebstore.google.com/detail/seobolt-seo-checker/kkinfapolpfcmhgljfcfjgdogaopepac)**
+
+To fix SEO inside WordPress, see [SEObolt](https://royalplugins.com/seobolt/), our paid plugin with SEO analysis, schema, sitemaps and redirects.
+
+## About this repository
+
+This is the product page for the extension. The code isn't here: the extension comes from the Chrome Web Store. For help, visit [support](https://royalplugins.com/support/).
+
+---
+
+More from Royal Plugins: [Royal Links Audit](https://github.com/royalplugins/royal-links-audit-chrome) · [Royal Access Accessibility Checker](https://github.com/royalplugins/royal-access-chrome) · [SEObolt](https://github.com/royalplugins/seobolt) · [Royal MCP](https://github.com/royalplugins/royal-mcp)
